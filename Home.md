@@ -1,5 +1,6 @@
 # Project Title: To-Do List App
 Authors:
+
 Ricardo Granados  (ricardog2002@csu.fullerton.edu)
 
 Guillian Daguplo(gdaguplo@csu.fullerton.edu)
