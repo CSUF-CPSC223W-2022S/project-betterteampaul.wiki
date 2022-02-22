@@ -26,7 +26,7 @@ With this app we want to ensure the students at CSUF know their way around the c
 - Work on a method to create new assignments and display assignments on a page in a structured order.
 
 
-<Login Page (Alejandro)> - This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created. 
-Alejandro - create arrays of e-mails and passwords that will work for the login page to proceed into the to-do list and create others that would not work possibly
+<Login Page (Alejandro)> - This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created.
+- create arrays of e-mails and passwords that will work for the login page to proceed into the to-do list and create others that would not work possibly
 
 
