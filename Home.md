@@ -16,11 +16,17 @@ The transition from online to in person classes has been a hectic process for ma
 With this app we want to ensure the students at CSUF know their way around the campus, while giving them a reliable way to keep track of relevant coursework. Our hope as a team is that this application will make the transition to in person classes less stressful. 
 
 ## Features
-<Feature 1 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
+<Notifications (Ricardo)> - The notification feature will push messages to the user prior to when an task is due to let them know that they need to complete that assignment 
 
-<Feature 2 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
 
-<Feature 3 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
+<Calendar View (Alexander)> - displays a calendar that shows your assignments on the day when it’s due.
 
-<Feature 4 (Developer Name)> - <Describe the purpose of the feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.>
+
+<To do list (Guillian)> - This will display a page listing all the assignments due on a given date when that date is clicked.
+- Work on a method to create new assignments and display assignments on a page in a structured order.
+
+
+<Login Page (Alejandro)> - This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created. 
+Alejandro - create arrays of e-mails and passwords that will work for the login page to proceed into the to-do list and create others that would not work possibly
+
 
