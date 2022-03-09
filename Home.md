@@ -25,7 +25,11 @@ With this app, we want to ensure the students at CSUF know their way around the 
 
 < To-do list (Guillian)> - This will display a page listing all the assignments due on a given date when that date is clicked.
 
-- Work on a method to create new assignments and display assignments on a page in a structured order.
+* ~~Work on a method to create new assignments and display assignments on a page in a structured order.~~
+   * Order the correct views by placing current objects into Horizontal and Vertical Stack Views
+   * Connect table view to a container to display user assignments on screen.
+   * Have a method to select assignments using the table view.
+   * Connect buttons to be able to mutate the cell values in the table.
 
 <Login Page (Alejandro)> - This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created.
 
