@@ -19,11 +19,14 @@ With this app, we want to ensure the students at CSUF know their way around the 
 
 ## Features
 
-<h2>Notifications (Ricardo)<h2> - The notification feature will push messages to the user prior to when a task is due to let them know that they need to complete that assignment
+<h2>Notifications (Ricardo)<h2> 
+The notification feature will push messages to the user prior to when a task is due to let them know that they need to complete that assignment
 
-<h2>Calendar View (Alexander)<h2> * displays a calendar that shows your assignments on the day when it’s due.
+<h2>Calendar View (Alexander)<h2> 
+displays a calendar that shows your assignments on the day when it’s due.
 
-<h2> To-do list (Guillian)<h2> * This will display a page listing all the assignments due on a given date when that date is clicked.
+<h2> To-do list (Guillian)<h2> 
+This will display a page listing all the assignments due on a given date when that date is clicked.
 
 * ~~Work on a method to create new assignments and display assignments on a page in a structured order.~~
    * Order the correct views by placing current objects into Horizontal and Vertical Stack Views
@@ -31,6 +34,7 @@ With this app, we want to ensure the students at CSUF know their way around the 
    * Have a method to select assignments using the table view.
    * Connect buttons to be able to mutate the cell values in the table.
 
-<h2>Login Page (Alejandro)<h2> - This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created.
+<h2>Login Page (Alejandro)<h2> 
+This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created.
 
 * create arrays of e-mails and passwords that will work for the login page to proceed into the to-do list and create others that would not work possibly
