@@ -11,30 +11,51 @@ Alejandro Ramos (alejandroramosh27@csu.fullerton.edu)
 
 ## Background and motivation
 
-The transition from online to in-person classes has been a hectic process for many students. Especially if it’s their first time being on campus! It can be hard to keep track of due dates for assignments while worrying about the daily commute. Some students have it harder, with responsibilities outside of school which makes it difficult to keep track of coursework. Other students have a difficult time finding their classes on campus, especially if it is their first time on campus.
+The transition from online to in-person classes has been hectic for many students, especially when it's their first time on campus! It can be hard to keep track of due dates for assignments while worrying about the daily commute. Some students have it harder, with responsibilities outside of school, making it challenging to keep track of coursework. Other students have difficulty finding their classes on campus, especially if it is their first time on campus.
 
 ## Summary
 
 With this app, we want to ensure the students at CSUF know their way around the campus while giving them a reliable way to keep track of relevant coursework. Our hope as a team is that this application will make the transition to in-person classes less stressful.
 
 ## Features
+$$ project check-in 2 update
 
 ### Notifications (Ricardo)
-The notification feature will push messages to the user prior to when a task is due to let them know that they need to complete that assignment
+For this project check-in, I modified one of my previous functions. Previously my selectMessage() function would pick a random message from an array of messages. I made one specific message a little harder to get than the others to make the app a little more fun. I also created an array that contains string values that represent the user's upcoming assignments. I created another function that would concatenate the Assignment to the push message. I also added a button that will display the full notification with the message, and the Assignment due. I encountered some signing and capabilities issues with Xcode, and I also had a problem with the notification displaying text off-screen.
+ 
+Todo list:
+* want to fix my notification to where it only displays text on the screen
+* want to add a feature where users have the option to turn notifications on and off.
+
 
 ### Calendar View (Alexander)
-displays a calendar that shows your assignments on the day when it’s due.
+What I did in this lab is create a struct and then put into the phone a date picker. The issue I had during this project is the view controller. For some reason, It was giving me an error about one of the buttons I added. I came to realize that I forgot to connect it to the functions. I added a date pick so that the user can input the date they want and then the calendar will pop up. 
+Todo list:
+* Describe what you plan to accomplish by the next code check-in. You can check the milestone list for reference.
+* Next time I will try to get user input and try to input that user input into the structs that I have.
+Also, I want to explore what Xcode can do.
 
-### To-do list (Guillian) 
-This will display a page listing all the assignments due on a given date when that date is clicked.
 
-* ~~Work on a method to create new assignments and display assignments on a page in a structured order.~~
-   * Order the correct views by placing current objects into Horizontal and Vertical Stack Views
-   * Connect table view to a container to display user assignments on screen.
-   * Have a method to select assignments using the table view.
-   * Connect buttons to be able to mutate the cell values in the table.
+### Assignments Display (Guillian) 
+As part of project check-in 2, I added a more concrete structure that contains the properties and methods for each Assignment. Each Assignment object will always have a name and due date, but the assignment details and assignment link will be optional. For each Assignment, users can retrieve any information about the Assignment through getters. While working on my updates I ran into a few problems; I could not connect the UITableView to a list of assignments that are displayed each Assignment and didn't include actions when pressing the buttons. However, I did connect each object to the view controller.
+
+Current focus:
+* Connect the UITableView with a list of Assignment objects to be able to display assignments
+* Add a method to edit assignments and add/remove assignments off the to-do list.
+* Need to grab user input using buttons and entries, so create a UI that collects that information.
+* Need to add setters for assignment properties. 
+
 
 ### Login Page (Alejandro)
-This will be where the user puts their e-mail and password in order to log into the app where the To-do list/Calendar are created.
+Changes: 
+- added password and e-mail validator, trying to use regex
+- added unit tests to check an example of an e-mail and password
+- added a label on the user interface to get an idea of how the login page will start appearing
+Issues: 
+- signing capabilities warning
+Solutions:
+ - it compiles, but the warning is still there
+
+
 
 * create arrays of e-mails and passwords that will work for the login page to proceed into the to-do list and create others that would not work possibly
