@@ -33,7 +33,7 @@ I want to fix my notification to where it only displays text on screen
 I want to add a feature where users have the option to turn notifications on and off
 
  
-#### Developer 2 Gullian:
+#### Developer 2 Guillian:
 As part of my changes for project check-in 2, I added a more concrete structure that contains the properties and methods for each Assignment. Each assignment will always have a name and due date, but the assignmentDetails and assignmentLink will be optional. For each assignment, users will be able to retrieve any information about the assignment through getters. While working on my updates I ran into a few problems, I was unable to connect the UITableView to a list of assignments that is displays each assignment and didn’t include actions for the buttons to perform when they are presesd. However I did connect each object to the view controller.
 
 #### Todo list:
@@ -72,6 +72,7 @@ For this project check in I fixed the wrap around issue with the notification te
 #### Todo list:
 1. Currently I have notifications set up to be displayed when the user presses a button. I want to change it to where notifications are instead displayed under a certain circumstance, like when a date is approaching
 2. Currently I have placeholder assignments that will be displayed in the notification message to the user.  I want to change that to where the message displays assignments/events that are planned by the user instead
+
 #### Developer 2 name: Guillian Daguplo
 As part of project check-in 3, I created a more fleshed out UI for the to-do list part of the assignment, I added a date picker which will select all assignments due by the selected date and display it in the table view. I also created a new assignment button that will migrate to a separate view which will collect Assignment information and store it inside a user’s Assignment list. My main focus for the next project check in will be to connect a list to the table view which will display each cell with the correct details on each assignment. I also aim to create a method to edit an existing assignment allowing to mutate any of the properties; as well as deleting the entire assignment
  
