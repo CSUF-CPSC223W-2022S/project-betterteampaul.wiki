@@ -24,7 +24,7 @@ With this app we want to ensure the students at CSUF know their way around the c
 
 ## Progress
 
-* Check-in 2 *
+* Check-in 2
 #### Developer 1 name: Ricardo Granados
 For this project check in, I modified one of my previous functions. Previously my selectMessage() function would just pick a random message from an array of messages. I made one specific message a little harder to get than the others just to make the app a little more fun. I also created an array that contains string values which represent the users upcoming assignments. I created another function that would concatenate the assignment to the push message. I also added a button that will display the full notification with the message, and the assignment due. I encountered some signing and capabilities issues with xcode, and I also had a problem with the notification displaying text off screen.
  
