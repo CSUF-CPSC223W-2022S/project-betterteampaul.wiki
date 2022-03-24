@@ -37,7 +37,7 @@ Also, I want to explore what Xcode can do.
 
 
 ### Assignments Display (Guillian) 
-As part of project check-in 2, I added a more concrete structure that contains the properties and methods for each Assignment. Each Assignment object will always have a name and due date, but the assignment details and assignment link will be optional. For each Assignment, users can retrieve any information about the Assignment through getters. While working on my updates I ran into a few problems; I could not connect the UITableView to a list of assignments that are displayed each Assignment and didn't include actions when pressing the buttons. However, I did connect each object to the view controller.
+As part of project check-in 3, I created a more fleshed out UI for the to-do list part of the assignment, I added a date picker which will select all assignments due by the selected date and display it in the table view. I also created a new assignment button that will migrate to a separate view which will collect Assignment information and store it inside a user’s Assignment list. My main focus for the next project check in will be to connect a list to the table view which will display each cell with the correct details on each assignment. I also aim to create a method to edit an existing assignment allowing to mutate any of the properties; as well as deleting the entire assignment
 
 Current focus:
 * Connect the UITableView with a list of Assignment objects to be able to display assignments
