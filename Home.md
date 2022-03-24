@@ -51,8 +51,8 @@ Current focus:
 For project check-in 3, I decided to make an alert property that gives the user an alert that they gave no e-mail or password if they try to log in without one, so that way they try to put something in. I also made a brand new user interface for the e-mail and password so that the user has something to type in. I encountered issues with the launch screen not appearing due to me trying to use a different storyboard that was not the main storyboard. 
 
 #### Todo list:
-I plan to allow trying to make the user enter the app next to see what it has to offer
-I want to try working on the navigation bar to switch between different pages of the app
+* I plan to allow trying to make the user enter the app next to see what it has to offer
+* I want to try working on the navigation bar to switch between different pages of the app
 
 
 
