@@ -28,24 +28,24 @@ With this app we want to ensure the students at CSUF know their way around the c
 #### Developer 1 name: Ricardo Granados
 For this project check in, I modified one of my previous functions. Previously my selectMessage() function would just pick a random message from an array of messages. I made one specific message a little harder to get than the others just to make the app a little more fun. I also created an array that contains string values which represent the users upcoming assignments. I created another function that would concatenate the assignment to the push message. I also added a button that will display the full notification with the message, and the assignment due. I encountered some signing and capabilities issues with xcode, and I also had a problem with the notification displaying text off screen.
  
-####Todo list:
+#### Todo list:
 I want to fix my notification to where it only displays text on screen
 I want to add a feature where users have the option to turn notifications on and off
 
  
-####Developer 2 Gullian:
+#### Developer 2 Gullian:
 As part of my changes for project check-in 2, I added a more concrete structure that contains the properties and methods for each Assignment. Each assignment will always have a name and due date, but the assignmentDetails and assignmentLink will be optional. For each assignment, users will be able to retrieve any information about the assignment through getters. While working on my updates I ran into a few problems, I was unable to connect the UITableView to a list of assignments that is displays each assignment and didn’t include actions for the buttons to perform when they are presesd. However I did connect each object to the view controller.
 
-####Todo list:
+#### Todo list:
 Connect the UITableView with a list of Assignment objects to be able to display assignments
 Add a method to be able to edit assignments and add/remove assignments off the to-do list.
 Need to be able to grab user input using buttons and entries so create a UI that collects that information.
 Need to add setters for assignment properties.. 
 
-####Developer 3 name: Alexander Zavaleta
+#### Developer 3 name: Alexander Zavaleta
 What I did in this lab is create a struct and then put into the phone a date picker. The issues I had during this project is the view controller. For some reason It was giving me an error about one of the buttons I added. I came to realize that I forgot to connect it to the functions. I added a date pick so that the user can input the date they want and then the calendar will pop up. 
 
-####Todo list:
+#### Todo list:
 Next time I will try to get user input and try to input that user input into the structs that I have.
 Also I want to explore what xcode can do.
  
@@ -60,9 +60,7 @@ Issues:
 Solutions:
  - it compiles, but the warning is still there
  
- 
- Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+#### Todo list:
 plan to giver user an error message for wrong e-mail and password
 add designs for User Interface
 try putting a user input button for user to type in
