@@ -97,3 +97,12 @@ For project check-in 3, I decided to make an alert property that gives the user 
 I plan to allow trying to make the user enter the app next to see what it has to offer
 I want to try working on the navigation bar to switch between different pages of the app
 
+Check in 4
+#### Developer 2 name: Guillian Daguplo
+As part of project check-in 4, I refactored my ViewControllers to be able to properly display the other features of the app, including the Settings Tab and Login Page. Most of the work for this check-in focused on merging the working prototype onto the main branch along with the other features. My main focus for the next check-in is to create connect data between different view controllers and add new assignments to the assignments list from a different view controller.
+ 
+#### Todo list:
+* Be able to create an assignment using the '+' feature.
+* be able to pass data between view controllers so new assignments can be added.
+* display newly created assignments onto the table view.
+
