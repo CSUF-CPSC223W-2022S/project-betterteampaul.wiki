@@ -24,7 +24,7 @@ With this app we want to ensure the students at CSUF know their way around the c
 
 ## Progress
 
-#Check-in 2
+###Check-in 2
 #### Developer 1 name: Ricardo Granados
 For this project check in, I modified one of my previous functions. Previously my selectMessage() function would just pick a random message from an array of messages. I made one specific message a little harder to get than the others just to make the app a little more fun. I also created an array that contains string values which represent the users upcoming assignments. I created another function that would concatenate the assignment to the push message. I also added a button that will display the full notification with the message, and the assignment due. I encountered some signing and capabilities issues with xcode, and I also had a problem with the notification displaying text off screen.
  
@@ -65,7 +65,7 @@ plan to giver user an error message for wrong e-mail and password
 add designs for User Interface
 try putting a user input button for user to type in
  
-#Check-in 3
+###Check-in 3
 #### Ricardo Granados:
 For this project check in I fixed the wrap around issue with the notification text. Before the notification would go off screen, and sometimes part of the message would get off. Now the entire message stays on screen. I also added a second screen to act as the notification settings. Users are now able to turn the notification settings on and off, so that they can choose if they get notifications or not. By default I have notifications on. I had difficulty with keeping the notification setting to be whatever the user last left the setting on. When the user would load the notification settings page, the notifications would always be turned off instead of the last state the user left it in. I also had a problem with the program unwrapping a nil value from on of the UILabels. However, I fixed the problem by creating a new class that inherits the UIViewController class.
  
@@ -97,7 +97,7 @@ For project check-in 3, I decided to make an alert property that gives the user 
 I plan to allow trying to make the user enter the app next to see what it has to offer
 I want to try working on the navigation bar to switch between different pages of the app
 
-#Check in 4
+###Check in 4
 #### Developer 2 name: Guillian Daguplo
 As part of project check-in 4, I refactored my ViewControllers to be able to properly display the other features of the app, including the Settings Tab and Login Page. Most of the work for this check-in focused on merging the working prototype onto the main branch along with the other features. My main focus for the next check-in is to create connect data between different view controllers and add new assignments to the assignments list from a different view controller.
  
