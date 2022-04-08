@@ -106,3 +106,10 @@ As part of project check-in 4, I refactored my ViewControllers to be able to pro
 * be able to pass data between view controllers so new assignments can be added.
 * display newly created assignments onto the table view.
 
+#### Developer 4 name: Alexander Zavaleta
+For project check in 5 I want to start to make and understand the date objects because of how difficult it is to implement them. I have read and watch some videos and it is hard to master them so i want to get a better grasp of them. I also want to touch up my page and see how and what I can improve. I am still trying to understand the date object but with more practice I think I can understand it.
+### Todo List:
+*I plan to touch up my calendar page a bit
+*I want to go more in depth on objects.
+
+
