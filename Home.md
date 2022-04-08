@@ -98,6 +98,13 @@ I plan to allow trying to make the user enter the app next to see what it has to
 I want to try working on the navigation bar to switch between different pages of the app
 
 ###Check in 4
+#### Developer 1 name: Ricardo Granados 
+For this project check-in we all merged our code together. We struggled a lot when it came to the merging because conflictions kept coming up preventing us from merging. However, we managed to figure out the merging so we have access to each other’s screens now. I also added another view controller. In this view controller users will be able to see all of their past notifications, in case they want to look back on any old assignments. I’m still struggling a bit with trying to figure out how to work with the notifications class built into swift.
+ 
+#### Todo list:
+I plan on refactoring my page that displays old notifications to look more organized
+I plan on finding a way to send pop up notifications to the user.
+
 #### Developer 2 name: Guillian Daguplo
 As part of project check-in 4, I refactored my ViewControllers to be able to properly display the other features of the app, including the Settings Tab and Login Page. Most of the work for this check-in focused on merging the working prototype onto the main branch along with the other features. My main focus for the next check-in is to create connect data between different view controllers and add new assignments to the assignments list from a different view controller.
  
@@ -106,10 +113,18 @@ As part of project check-in 4, I refactored my ViewControllers to be able to pro
 * be able to pass data between view controllers so new assignments can be added.
 * display newly created assignments onto the table view.
 
-#### Developer 4 name: Alexander Zavaleta
+#### Developer 3 name: Alexander Zavaleta
 For project check in 5 I want to start to make and understand the date objects because of how difficult it is to implement them. I have read and watch some videos and it is hard to master them so i want to get a better grasp of them. I also want to touch up my page and see how and what I can improve. I am still trying to understand the date object but with more practice I think I can understand it.
 ### Todo List:
 *I plan to touch up my calendar page a bit
 *I want to go more in depth on objects.
+
+#### Developer 4 name: Alejandro Ramos
+For project check-in 4, I got to merge my login page into main, so everyone else could start from there and go into their own storyboards. I got to also create a new storybaord page called the sign up page. This page will be used for new users that want to create an account for the app. Once created they will be lead to the app.
+ 
+#### Todo list:
+I plan to try to merge my sign up page into main for use soon
+I plan to work on a user structure that will give each user their own proper assignments and setting configurations
+
 
 
