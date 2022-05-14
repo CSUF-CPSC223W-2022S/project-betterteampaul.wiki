@@ -124,7 +124,44 @@ For project check-in 4, I got to merge my login page into main, so everyone else
  
 #### Todo list:
 I plan to try to merge my sign up page into main for use soon
-I plan to work on a user structure that will give each user their own proper assignments and setting configurations
+
+**Check-in 5**
+
+### Developer 1: Ricardo Granados
+For this project I managed to send notifications to the user’s phone when they’re not on the app. Once they log on to my notification display page, after 5 seconds they’ll get a notification about upcoming assignments. I’ve also managed to populate a table view with all of the past notification a user has received. Any notifications that were sent beforehand are saved and they can check it whenever. It was a little difficult figuring how to save my data to a table view, because each time I loaded into that screen the previous data would be lost. However I managed to fix it using an array to store the data that populates the table view.
+
+### To Do List:
+For the final project check in I will change the notifications to display the due an assignment is due rather than after 5 seconds that notifications are created. I’ve mainly had it set to be 5 seconds after the notification request were created because I wanted to test to see if my notifications actually showed up, so for the next one I’ll change it to where they pop up at the appropriate time.
+
+#### Developer 3 name: Alejandro Ramos 
+For project check-in 5, I added a new structure for the sign up page which takes into account if password and the re-enter password match up with each other and if they do not match then an error message is given. I also added user authentication for the login page to make sure the user’s login and password are valid to go to the app. If they don’t match then an error message is also given. 
+
+### Todo List:
+Review the code and make any last minute changes.
+
+#### Developer 4 name: Alexander Zavaleta
+For project check-in 5, I added images to try to make the app more friendly and make the user know what to press in order to not get confused. I also added test to tell the user what to do that way the user can know for sure what they have to do.
+
+### Todo List:
+Review the codes and make any last minute changes.
+
+Final Check in
+### Developer 1: Ricardo Granados
+For this project check in I made a simple to change to my notifications. Instead of displaying them 5 seconds after they are created, I have them displayed on the dates when notifications are due. I stored the assignments inside of the array, and using those the dates inside the assignment items, I created a notification request for each of those assignments and scheduled them to send on the corresponding date.
+ 
+### Developer 2: Guillian Daguplo
+For this final check in I implemented filtering by date and update my structure to provide Ricardo with the list of unsortedAssignments. I also prevented the list using to display due assignments from being reinitialized with deleted instances so that one an assignment is deleted, it is deleted forever.
+A lot of future features can be implemented, my to-do list isn’t perfect. If our group were to pick up this project again I could look to implementing a more efficient data structure to store and keep track of assignments. I can also allow users to edit assignments but overall it is a good prototype.
+ 
+### Developer 3 name: Alexander Zavaleta
+For this last project I just added images and check to make sure that everything in my end works fine. I had a little bit of trouble uploading an image but I got it to work in the end and it was not that bad to implement.
+
+### Todo List:
+Make sure everything works fine
+
+### Developer 4: Alejandro Ramos
+I completed my feature during the 5th project check in, so for this one I just went through my code and double checked my features to make sure everything worked.
+
 
 
 
